@@ -1,0 +1,407 @@
+
+/* ==========================
+   1. Global Styling
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #263248;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ==========================
+   2. Header
+========================== */
+
+.header {
+    background: linear-gradient(135deg, #3457d5, #6846c7);
+    color: white;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #e5eaff;
+}
+
+/* ==========================
+   3. Main Content
+========================== */
+
+.main-content {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+/* ==========================
+   4. Task Form
+========================== */
+
+.task-form-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 30px;
+}
+
+.task-form-section h2,
+.filter-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.task-form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 7px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7dce5;
+    border-radius: 7px;
+    font-size: 14px;
+    background-color: white;
+    color: #263248;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #a5b4fc;
+    border-color: #526de0;
+}
+
+/* Add Button */
+
+.add-btn {
+    background-color: #405bd5;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background-color: #3048b4;
+}
+
+/* ==========================
+   5. Filter Buttons
+========================== */
+
+.filter-section {
+    margin-bottom: 20px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: white;
+    border: 1px solid #dce1eb;
+    padding: 9px 20px;
+    border-radius: 7px;
+    color: #4b5563;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.active-filter {
+    background-color: #405bd5;
+    color: white;
+    border-color: #405bd5;
+}
+
+/* ==========================
+   6. Task List
+========================== */
+
+.task-list {
+    list-style: none;
+}
+
+.task-item {
+    background-color: white;
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.task-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #405bd5;
+}
+
+.task-details {
+    flex: 1;
+}
+
+.task-title {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Completed Task */
+
+.completed {
+    text-decoration: line-through;
+    color: #9299a6;
+}
+
+/* Task Metadata */
+
+.task-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.priority {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Priority Colors */
+
+.priority.low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.priority.medium {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.priority.high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.due-date {
+    font-size: 12px;
+    color: #788293;
+}
+
+/* ==========================
+   7. Edit and Delete Buttons
+========================== */
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.edit-btn {
+    background-color: #e0e7ff;
+    color: #354fc0;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.edit-btn:hover {
+    background-color: #c7d2fe;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+/* ==========================
+   8. Footer
+========================== */
+
+.footer {
+    background-color: #202c43;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+.footer p {
+    margin: 3px 0;
+}
+
+
+
+/* ==========================
+   9. Responsive Design
+========================== */
+
+/* Tablet Screens */
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .task-form {
+        flex-wrap: wrap;
+    }
+
+    .form-group {
+        min-width: 200px;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .task-actions {
+        margin-left: 33px;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 25px 0;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding-top: 20px;
+    }
+
+    .task-form-section {
+        padding: 18px;
+    }
+
+    .task-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .filter-buttons {
+        gap: 7px;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 12px;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .task-details {
+        min-width: 0;
+    }
+
+    .task-title {
+        font-size: 14px;
+    }
+
+    .task-meta {
+        gap: 7px;
+    }
+
+    .task-actions {
+        width: 100%;
+        margin-left: 28px;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        flex: 1;
+    }
+
+    .footer {
+        font-size: 11px;
+    }
+}
